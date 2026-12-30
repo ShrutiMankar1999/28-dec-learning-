@@ -13,3 +13,14 @@ bring all stuffs
 bring all stuffs
 bring all stuffs
 bring all stuffs
+kkprint
+
+
+print("remove stuffs")
+print("remove stuffs")
+print("remove stuffs")
+print("remove stuffs")
+print("remove stuffs")
+print("remove stuffs")
+print("remove stuffs")
+print("remove stuffs")
