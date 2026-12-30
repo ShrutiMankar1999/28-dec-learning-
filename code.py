@@ -24,3 +24,32 @@ print("remove stuffs")
 print("remove stuffs")
 print("remove stuffs")
 print("remove stuffs")
+
+
+
+
+print("start gym today")
+print("start gym today")
+
+print("start gym today")
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+print("start gym today")
+
+
